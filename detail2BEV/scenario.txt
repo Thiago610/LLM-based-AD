@@ -1,0 +1,15 @@
+In daylight, the ego vehicle is on an urban side road with a bus-only lane.   Direct sunlight causes the camera to capture a blurry image as the vehicle nears a bus stop.   A bus is pulling out, and the risk arises from the potential misjudgment of the bus's movement.
+
+In daylight, the ego vehicle is navigating a T-junction on an urban main road.  A bus is stopped at a bus stop, obscuring the view of the side road.  As the ego vehicle proceeds, a motorcycle emerges from behind the bus, entering the intersection unexpectedly.
+
+During the day, the ego vehicle is driving through a tunnel on an urban expressway.     A construction worker accidentally knocks over a warning cone, which rolls onto the road surface, posing a potential hazard to the ego vehicle.
+
+In daylight conditions, the ego vehicle is navigating a Y-junction on an urban side road.   The road structure at the Y-junction creates a blind spot.   As the ego vehicle makes a turn, an engineering vehicle appears from the obscured road, having been hidden by the junction's angle.
+
+On a rainy day, the ego vehicle is traveling on an urban main road.  Due to the rain, water pooling occurs on the road surface, making it slippery.  A bus ahead suddenly brakes to avoid a pedestrian holding an umbrella who steps onto the road from a bus stop, creating a risk of collision for the ego vehicle.
+
+On a sunny day, the ego vehicle is traveling on an urban main road.  A cyclist suddenly swerves into the motor vehicle lane to avoid a parked car, entering the ego vehicle's field of view unexpectedly, creating a potential collision risk.
+
+The ego vehicle is driving on an urban main road at night.  The streetlights are malfunctioning, causing the road to be poorly lit. A pedestrian wearing dark clothing suddenly steps onto the road from a poorly lit sidewalk, entering the ego vehicle's field of view at the last moment.
+
+In foggy conditions, the ego vehicle is driving on a straight urban main road.   A motorcycle, barely visible due to the fog, suddenly cuts across the ego vehicle's path from a side road, creating a sudden obstacle and a potential hazard.
